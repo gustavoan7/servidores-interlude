@@ -90,7 +90,8 @@
       "anticheat": null,
       "cliente_proprio": "nao_diz",
       "populacao": null,
-      "fonte": "DNS do domínio oficial"
+      "fonte": "DNS do domínio oficial",
+      "cadastro": "https://www.l2royale.com/inscrever"
     },
     {
       "id": "zyng",
