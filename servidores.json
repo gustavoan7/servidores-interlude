@@ -26,44 +26,6 @@
       "conta_automatica": true
     },
     {
-      "id": "l2macabro",
-      "nome": "L2Macabro x500",
-      "categoria": "pvp",
-      "taxas": "x500",
-      "idioma": "pt",
-      "host": "190.102.42.9",
-      "porta": 2106,
-      "site": "https://www.l2macabro.com.br/",
-      "cadastro": "https://www.l2macabro.com.br/Accounts/cadastro.php",
-      "patch": {
-        "obrigatorio": null,
-        "link": "https://www.l2macabro.com.br/?page=download"
-      },
-      "anticheat": null,
-      "cliente_proprio": "nao_diz",
-      "populacao": "não informa",
-      "fonte": "https://www.l2macabro.com.br/"
-    },
-    {
-      "id": "l2glaspyer",
-      "nome": "L2 GlasPyer x25",
-      "categoria": "mid",
-      "taxas": "x25",
-      "idioma": "pt",
-      "host": "l2glaspyer.servegame.com",
-      "porta": 2106,
-      "site": "https://l2glaspyer.wixsite.com/l2glaspyer",
-      "cadastro": "https://l2glaspyer.wixsite.com/l2glaspyer/cadastre-se",
-      "patch": {
-        "obrigatorio": null,
-        "link": "https://drive.google.com/file/d/127GRErNyXK-JSHl8wfVoMBECcIR284Xw/view"
-      },
-      "anticheat": null,
-      "cliente_proprio": "nao_diz",
-      "populacao": "não informa",
-      "fonte": "https://l2glaspyer.wixsite.com/l2glaspyer"
-    },
-    {
       "id": "zyng",
       "nome": "ZYNG Interlude x10",
       "categoria": "mid",
@@ -77,6 +39,45 @@
       "cliente_proprio": "nao_diz",
       "populacao": "não informa",
       "fonte": "https://www.gamestop200.com/details/974"
+    },
+    {
+      "id": "kosglad",
+      "nome": "Kosglad (2008 e 50x)",
+      "categoria": "mid",
+      "taxas": "2008 e x50",
+      "idioma": "pt",
+      "host": "kosglad.serveftp.com",
+      "porta": 2106,
+      "site": "https://kosglad.com.br/",
+      "patch": null,
+      "anticheat": "SmartGuard",
+      "cliente_proprio": "nao_diz",
+      "populacao": null,
+      "fonte": "l2.ini do patch oficial",
+      "cadastro": "https://2008.kosglad.com.br/ucp/?page=register"
+    },
+    {
+      "id": "l2brazucas",
+      "nome": "L2 Brazucas x1000",
+      "categoria": "high",
+      "taxas": "x1000",
+      "idioma": "pt",
+      "host": "l2brazucas.servegame.com",
+      "porta": 2106,
+      "site": "https://l2brazucas.com",
+      "patch": {
+        "obrigatorio": null,
+        "link": "https://l2brazucas.com/baixar/",
+        "direto": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=18CBh633LIwejs4rtwqMdTtJn6BxO_qGm",
+        "formato": "rar",
+        "tamanho": "1,4 GB",
+        "tamanho_bytes": 1496079814,
+        "hospedagem": "Google Drive"
+      },
+      "anticheat": "SmartGuard",
+      "cliente_proprio": "nao_diz",
+      "populacao": null,
+      "fonte": "l2.ini do patch oficial"
     }
   ]
 }
