@@ -47,6 +47,21 @@
       "fonte": "https://l2extremepvp.tech/ e DNS"
     },
     {
+      "id": "l2royale",
+      "nome": "L2 Royale",
+      "categoria": "outros",
+      "taxas": null,
+      "idioma": "pt",
+      "host": "game.l2royale.com",
+      "porta": 2106,
+      "site": "https://www.l2royale.com/",
+      "patch": null,
+      "anticheat": null,
+      "cliente_proprio": "nao_diz",
+      "populacao": null,
+      "fonte": "DNS do domínio oficial"
+    },
+    {
       "id": "zyng",
       "nome": "ZYNG Interlude x10",
       "categoria": "mid",
