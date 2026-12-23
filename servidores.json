@@ -55,29 +55,6 @@
       "populacao": null,
       "fonte": "l2.ini do patch oficial",
       "cadastro": "https://2008.kosglad.com.br/ucp/?page=register"
-    },
-    {
-      "id": "l2brazucas",
-      "nome": "L2 Brazucas x1000",
-      "categoria": "high",
-      "taxas": "x1000",
-      "idioma": "pt",
-      "host": "l2brazucas.servegame.com",
-      "porta": 2106,
-      "site": "https://l2brazucas.com",
-      "patch": {
-        "obrigatorio": null,
-        "link": "https://l2brazucas.com/baixar/",
-        "direto": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=18CBh633LIwejs4rtwqMdTtJn6BxO_qGm",
-        "formato": "rar",
-        "tamanho": "1,4 GB",
-        "tamanho_bytes": 1496079814,
-        "hospedagem": "Google Drive"
-      },
-      "anticheat": "SmartGuard",
-      "cliente_proprio": "nao_diz",
-      "populacao": null,
-      "fonte": "l2.ini do patch oficial"
     }
   ]
 }
