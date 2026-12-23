@@ -26,6 +26,27 @@
       "conta_automatica": true
     },
     {
+      "id": "l2extremepvp",
+      "nome": "L2 Extreme PVP x1000",
+      "categoria": "high",
+      "taxas": "x1000",
+      "idioma": "pt",
+      "host": "l2extremepvp.tech",
+      "porta": 2106,
+      "site": "https://l2extremepvp.tech/",
+      "patch": {
+        "obrigatorio": null,
+        "link": "https://l2extremepvp.tech/",
+        "direto": null
+      },
+      "anticheat": null,
+      "cliente_proprio": "nao_diz",
+      "cadastro": "https://l2extremepvp.tech/#cadastro",
+      "conta_automatica": true,
+      "populacao": "36 online pelo site, 2026-12-23",
+      "fonte": "https://l2extremepvp.tech/ e DNS"
+    },
+    {
       "id": "zyng",
       "nome": "ZYNG Interlude x10",
       "categoria": "mid",
