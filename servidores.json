@@ -1,4 +1,30 @@
 {
   "atualizado": "2026-12-23",
-  "servidores": []
+  "servidores": [
+    {
+      "id": "l2kaeloth",
+      "nome": "L2 Kaeloth x10",
+      "categoria": "mid",
+      "taxas": "x10",
+      "idioma": "en",
+      "host": "play.l2kaeloth.com",
+      "porta": 2106,
+      "site": "https://l2kaeloth.com/",
+      "patch": {
+        "obrigatorio": null,
+        "link": "https://l2kaeloth.com/#download",
+        "direto": "https://drive.usercontent.google.com/download?id=1w3wxllEFfAshY-wJUXI67cGpUCEPwEcA&export=download&authuser=0&confirm=t",
+        "formato": "zip",
+        "tamanho": "3,0 GB (cliente completo)",
+        "tamanho_bytes": 3175322910,
+        "hospedagem": "Google Drive"
+      },
+      "anticheat": null,
+      "cliente_proprio": "nao_diz",
+      "populacao": "não informa; abriu em 18/12/2026",
+      "fonte": "l2.ini do cliente oficial (Google Drive, link em https://l2kaeloth.com/#download)",
+      "obs": "Login e jogo responderam ao protocolo do Torvale em 2026-12-23. Entrada no mundo ainda não testada.",
+      "provado": null
+    }
+  ]
 }
