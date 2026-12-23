@@ -122,7 +122,8 @@
       "cliente_proprio": "nao_diz",
       "populacao": null,
       "fonte": "l2.ini do patch oficial",
-      "cadastro": "https://2008.kosglad.com.br/ucp/?page=register"
+      "cadastro": null,
+      "cadastro_aviso": "A conta do Kosglad é criada no launcher deles, no Windows."
     },
     {
       "id": "l2mad",
