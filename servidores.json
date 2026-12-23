@@ -55,6 +55,48 @@
       "populacao": null,
       "fonte": "l2.ini do patch oficial",
       "cadastro": "https://2008.kosglad.com.br/ucp/?page=register"
+    },
+    {
+      "id": "l2mad",
+      "nome": "L2Mad (x1 a x1200)",
+      "categoria": "mid",
+      "taxas": "x1, x10, x30, x100 e x1200",
+      "idioma": "en",
+      "host": "itluc-l2.com",
+      "porta": 2106,
+      "site": "https://l2mad.ws/",
+      "patch": {
+        "obrigatorio": null,
+        "link": "https://l2mad.ws/",
+        "direto": "https://mad-storage.net/L2MAD_x1_x10_x30_x100_x1200_Patch_v7.2.4.zip",
+        "formato": "zip",
+        "hospedagem": "mad-storage.net"
+      },
+      "anticheat": "Active Anticheat",
+      "cliente_proprio": "nao_diz",
+      "populacao": "3.400 no x30, segundo o site",
+      "fonte": "l2.ini do patch oficial"
+    },
+    {
+      "id": "l2mad-x100000",
+      "nome": "L2Mad x100000",
+      "categoria": "high",
+      "taxas": "x100000",
+      "idioma": "en",
+      "host": "itpw-l2.com",
+      "porta": 2106,
+      "site": "https://l2mad.ws/",
+      "patch": {
+        "obrigatorio": null,
+        "link": "https://l2mad.ws/",
+        "direto": "https://mad-storage.net/L2MAD_x100000_Patch_v6.2.6.zip",
+        "formato": "zip",
+        "hospedagem": "mad-storage.net"
+      },
+      "anticheat": "Active Anticheat",
+      "cliente_proprio": "nao_diz",
+      "populacao": "88, segundo o site",
+      "fonte": "l2.ini do patch oficial"
     }
   ]
 }
