@@ -62,6 +62,22 @@
       "fonte": "DNS do domínio oficial"
     },
     {
+      "id": "l2marketpvp",
+      "nome": "Market PVP x75",
+      "categoria": "mid",
+      "taxas": "x75, adena x70, drop x15",
+      "idioma": "pt",
+      "host": "l2marketpvp.tech",
+      "porta": 2106,
+      "site": "https://l2marketpvp.tech/",
+      "patch": null,
+      "anticheat": null,
+      "cliente_proprio": "nao_diz",
+      "cadastro": "https://l2marketpvp.tech/#registro",
+      "populacao": "estreou em 21/12/2026",
+      "fonte": "DNS do domínio oficial"
+    },
+    {
       "id": "l2royale",
       "nome": "L2 Royale",
       "categoria": "outros",
